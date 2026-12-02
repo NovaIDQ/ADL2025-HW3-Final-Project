@@ -1,0 +1,12 @@
+{"id": "s001", "prompt": "如何在一周内高效读完一本专业书？", "difficulty": 1, "category": "study"}
+{"id": "s002", "prompt": "怎样制定一份适合自己的每周健身计划？", "difficulty": 1, "category": "lifestyle"}
+{"id": "s003", "prompt": "请说明用 Python 读取 CSV 文件并做基础统计的步骤。", "difficulty": 1, "category": "coding"}
+{"id": "s004", "prompt": "如何把一个复杂项目拆解成可执行的任务清单？", "difficulty": 2, "category": "productivity"}
+{"id": "s005", "prompt": "请解释什么是过拟合，以及常见的缓解方法。", "difficulty": 2, "category": "ml"}
+{"id": "s006", "prompt": "怎样设计一份结构清晰的学术汇报幻灯片？", "difficulty": 2, "category": "writing"}
+{"id": "s007", "prompt": "请给出一个从零学习数据分析的学习路线。", "difficulty": 3, "category": "study"}
+{"id": "s008", "prompt": "如何评估一个大语言模型在问答任务上的表现？", "difficulty": 3, "category": "ml"}
+{"id": "s009", "prompt": "请说明如何在团队中推动一次代码评审流程改进。", "difficulty": 3, "category": "engineering"}
+{"id": "s010", "prompt": "怎样为一个小型创业项目做市场调研？", "difficulty": 4, "category": "business"}
+{"id": "s011", "prompt": "请设计一套用于课程项目的实验记录与复现规范。", "difficulty": 4, "category": "research"}
+{"id": "s012", "prompt": "如何系统地排查一个偶发性的线上性能问题？", "difficulty": 5, "category": "engineering"}

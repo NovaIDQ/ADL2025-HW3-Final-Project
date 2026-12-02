@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+models/
+dist/
+*.zip
+.pytest_cache/
+.ipynb_checkpoints/

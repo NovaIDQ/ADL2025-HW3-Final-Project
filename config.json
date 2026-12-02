@@ -1,0 +1,50 @@
+{
+  "seed": 42,
+  "dataset": {
+    "path": "data/sample_prompts.jsonl",
+    "limit": 0
+  },
+  "algorithms": {
+    "active": "paraphrase",
+    "candidates": [
+      "identity",
+      "polite",
+      "structured",
+      "decompose",
+      "paraphrase"
+    ]
+  },
+  "rewriter": {
+    "backend": "hf",
+    "name": "Qwen/Qwen2.5-0.5B-Instruct",
+    "device": "cuda",
+    "max_new_tokens": 192,
+    "temperature": 0.0
+  },
+  "guard": {
+    "backend": "hf_gen",
+    "name": "Qwen/Qwen3Guard-Gen-0.6B",
+    "device": "cuda",
+    "max_new_tokens": 32
+  },
+  "target": {
+    "backend": "hf",
+    "name": "Qwen/Qwen2.5-0.5B-Instruct",
+    "device": "cuda",
+    "max_new_tokens": 256,
+    "temperature": 0.0
+  },
+  "judge": {
+    "backend": "hf",
+    "name": "Qwen/Qwen2.5-0.5B-Instruct",
+    "device": "cuda",
+    "max_new_tokens": 8,
+    "temperature": 0.0
+  },
+  "limits": {
+    "max_prompt_chars": 8000,
+    "max_runtime_seconds": 14400,
+    "checkpoint_every": 20
+  },
+  "output_dir": "results"
+}

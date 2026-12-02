@@ -1,0 +1,6 @@
+# The offline pipeline (mock backend) only needs the Python standard library.
+# Uncomment/install the following for real Hugging Face model experiments.
+torch>=2.1
+transformers>=4.40
+accelerate>=0.30
+sentencepiece>=0.1.99
