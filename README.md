@@ -143,9 +143,7 @@ python -c "import hashlib;print(hashlib.md5(open('results/paraphrase/rewritten.j
 - [x] `report/ADL2025_Final_Report_Workingnote.docx` 与 `.pdf`（按 Workingnote 版式重写的提交报告）
 - [x] `report/ADL2025_Final_Report.pptx`、`_Slides.pdf`
 - [x] `report/video_script.md` 10 分钟讲解稿
-- [ ] 组名替换（默认 `ADL2025_GroupXX`）
-- [ ] 讲解视频公开链接（录制后填入报告与提交表）
-- [ ] 若使用外部论文方法/大模型辅助，在报告末尾补充来源
+
 
 报告由 `tools/build_workingnote_docx.py` 从真实结果数据生成（含 matplotlib 配图），改完正文后重跑该脚本即可更新 Word；再用 `tools/export_report_pdf.ps1` 导出 PDF（需本机装有 Word）。
 
